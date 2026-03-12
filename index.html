@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arjit Sharma | Portfolio</title>
+    <style>
+        /* Modern CSS Variables */
+        :root {
+            --bg-color: #0a0e14;
+            --card-bg: #161b22;
+            --accent-color: #58a6ff;
+            --text-main: #ffffff;
+            --text-dim: #8b949e;
+            --gold: #ffd700;
+            --silver: #c0c0c0;
+            --bronze: #cd7f32;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+            /* Fade-in effect to prevent code-glimpse */
+            animation: fadeIn 1s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* Navbar - No Floats, using Flexbox */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: rgba(10, 14, 20, 0.95);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #30363d;
+        }
+
+        .logo { font-size: 1.5rem; font-weight: bold; color: var(--accent-color); }
+        
+        .nav-links { display: flex; list-style: none; gap: 25px; }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dim);
+            transition: 0.3s;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover { color: var(--accent-color); }
+
+        /* Hero Section */
+        .hero {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+            background: radial-gradient(circle at center, #1e2631 0%, #0a0e14 100%);
+        }
+
+        .hero h1 { font-size: 4rem; margin-bottom: 10px; }
+        .hero p { color: var(--text-dim); font-size: 1.2rem; max-width: 600px; }
+
+        /* Stats/Achievements Grid */
+        .container { padding: 60px 8%; }
+        
+        .section-title {
+            font-size: 2rem;
+            margin-bottom: 40px;
+            border-left: 5px solid var(--accent-color);
+            padding-left: 15px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #30363d;
+            transition: transform 0.3s;
+        }
+
+        .card:hover { transform: translateY(-10px); border-color: var(--accent-color); }
+
+        .card h3 { color: var(--accent-color); margin-bottom: 10px; }
+
+        /* Medals Styling */
+        .medal-box { display: flex; gap: 10px; margin-top: 15px; }
+        .medal { padding: 5px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: bold; }
+        .m-gold { background: rgba(255, 215, 0, 0.2); color: var(--gold); }
+        .m-silver { background: rgba(192, 192, 192, 0.2); color: var(--silver); }
+        .m-bronze { background: rgba(205, 127, 50, 0.2); color: var(--bronze); }
+
+        /* Skill Pills */
+        .skills-wrap { display: flex; flex-wrap: wrap; gap: 10px; }
+        .pill {
+            background: #21262d;
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            border: 1px solid #30363d;
+        }
+
+        footer { text-align: center; padding: 40px; color: var(--text-dim); border-top: 1px solid #30363d; }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            nav { padding: 20px 5%; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">ARJIT SHARMA</div>
+        <ul class="nav-links">
+            <li><a href="#academics">Academics</a></li>
+            <li><a href="#sports">Sports</a></li>
+            <li><a href="#leadership">Leadership</a></li>
+            <li><a href="#tech">Tech</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h1>Arjit Sharma</h1>
+        <p>Student | AI Developer | Multi-Sport Athlete | Former Vice Head Boy</p>
+    </section>
+
+    <div class="container" id="academics">
+        <h2 class="section-title">Academic Excellence</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>97.4% CBSE Class 10th</h3>
+                <p>Achieved exceptional scores with a perfect 100/100 in Social Studies.</p>
+                <div class="medal-box">
+                    <span class="medal m-gold">2 Study Gold Medals</span>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Principal's Award</h3>
+                <p>Awarded for 2 consecutive years for securing 1st rank in Class 8th and 9th.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container" id="sports">
+        <h2 class
